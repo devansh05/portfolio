@@ -58,6 +58,7 @@ Open http://localhost:3000 in your browser.
 
 - [High-Level Design](./docs/HLD.md)
 - [Low-Level Design](./docs/LLD.md)
+- [Project Requirement Document](./docs/PRD.md)
 
 ## Deployment
 
