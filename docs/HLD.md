@@ -51,7 +51,7 @@ through Cloudflare's global network.
 
 ## 6. Infrastructure
 
-- Domain - portfolio.devanshbataan.dev
+- Domain - devanshbataan.dev
 - Hosting - Cloudflare Workers Static Assets
 - Dedicated servers - None
 - Backend - None
