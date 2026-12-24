@@ -6,7 +6,7 @@ development projects.
 
 ## Website
 
-Planned URL - https://portfolio.devanshbataan.dev
+Planned URL - https://devanshbataan.dev
 
 ## Technology Stack
 
