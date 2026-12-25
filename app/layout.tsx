@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { schibstedGrotesk, sono, instrumentSerif } from "./fonts";
 
 export const metadata: Metadata = {
   title: "Devansh Bataan | AI Full Stack Engineer",
@@ -13,7 +14,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html
+      lang="en"
+      className={`${schibstedGrotesk.variable} ${sono.variable} ${instrumentSerif.variable}`}
+    >
       <body>{children}</body>
     </html>
   );
