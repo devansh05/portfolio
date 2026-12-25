@@ -16,6 +16,13 @@
   --body-line-height: calc(24 / 14);
 }
 
+:root[data-theme="dark"] {
+  --background: #1c1b18;
+  --foreground: #faf3e0;
+  --muted-foreground: #b5ae9c;
+  --border: #3a3730;
+}
+
 @theme inline {
   /* Colours */
   --color-background: var(--background);
@@ -33,13 +40,11 @@
   --spacing-gutter: var(--page-gutter);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #1c1b18;
-    --foreground: #faf3e0;
-    --muted-foreground: #b5ae9c;
-    --border: #3a3730;
-  }
+:root[data-theme="dark"] {
+  --background: #1c1b18;
+  --foreground: #faf3e0;
+  --muted-foreground: #b5ae9c;
+  --border: #3a3730;
 }
 
 body {
