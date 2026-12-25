@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { schibstedGrotesk, sono, instrumentSerif } from "./fonts";
+import Container from "../components/layout/container/container";
 
 export const metadata: Metadata = {
   title: "Devansh Bataan | AI Full Stack Engineer",
@@ -18,7 +19,9 @@ export default function RootLayout({
       lang="en"
       className={`${schibstedGrotesk.variable} ${sono.variable} ${instrumentSerif.variable}`}
     >
-      <body>{children}</body>
+      <body>
+        <Container>{children}</Container>
+      </body>
     </html>
   );
 }
