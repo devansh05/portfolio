@@ -11,7 +11,8 @@
         "home": "Home",
         "projects": "Projects",
         "experience": "Experience",
-        "blogs": "Blogs"
+        "blogs": "Blogs",
+        "writing": "Writing"
     },
     "Metadata": {
         "title": "{name} | {designation}",
