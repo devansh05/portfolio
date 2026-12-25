@@ -1,0 +1,16 @@
+{
+    "Profile": {
+        "name": "Devansh Bataan",
+        "initials": "DB",
+        "username": "@devansh",
+        "designation": "AI Full Stack Engineer",
+        "alias": "aka"
+    },
+    "Navigation": {
+        "writing": "Writing"
+    },
+    "Metadata": {
+        "title": "{name} | {designation}",
+        "description": "Professional portfolio of {name}, an {designation} with 9 years of experience."
+    }
+}
