@@ -5,6 +5,7 @@ import Container from "@/components/layout/container/container";
 import ProfileIdentity from "@/components/molecules/profile-identity/profile-identity";
 import { getTranslations } from "next-intl/server";
 import { defaultLocale, directions } from "@/i18n/config";
+import Navigation from "@/components/molecules/navigation/navigation";
 
 export async function generateMetadata(): Promise<Metadata> {
   const profile = await getTranslations("Profile");
@@ -35,6 +36,7 @@ export default function RootLayout({
       <body>
         <header className="pt-[clamp(2rem,8vw,5rem)]">
           <ProfileIdentity />
+          <Navigation />
         </header>
         <Container>{children}</Container>
       </body>

@@ -7,7 +7,11 @@
         "alias": "aka"
     },
     "Navigation": {
-        "writing": "Writing"
+        "label": "Main navigation",
+        "home": "Home",
+        "projects": "Projects",
+        "experience": "Experience",
+        "blogs": "Blogs"
     },
     "Metadata": {
         "title": "{name} | {designation}",
