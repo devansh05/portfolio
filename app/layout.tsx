@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { schibstedGrotesk, sono, instrumentSerif } from "./fonts";
-import Container from "../components/layout/container/container";
+import Container from "@/components/layout/container/container";
+import ProfileIdentity from "@/components/molecules/profile-identity/profile-identity";
 
 export const metadata: Metadata = {
   title: "Devansh Bataan | AI Full Stack Engineer",
@@ -20,6 +21,9 @@ export default function RootLayout({
       className={`${schibstedGrotesk.variable} ${sono.variable} ${instrumentSerif.variable}`}
     >
       <body>
+        <header className="pt-[clamp(2rem,8vw,5rem)]">
+          <ProfileIdentity />
+        </header>
         <Container>{children}</Container>
       </body>
     </html>
