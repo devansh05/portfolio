@@ -30,6 +30,7 @@
 
   /* Layout */
   --container-content: var(--content-width);
+  --spacing-gutter: var(--page-gutter);
 }
 
 @media (prefers-color-scheme: dark) {
