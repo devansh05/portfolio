@@ -14,6 +14,11 @@
   /* Typography */
   --body-font-size: 0.875rem;
   --body-line-height: calc(24 / 14);
+
+  /* Section divider */
+  --divider-red: #e65a3b;
+  --divider-yellow: #efbe35;
+  --divider-green: #4c9655;
 }
 
 :root[data-theme="dark"] {
@@ -38,6 +43,11 @@
   /* Layout */
   --container-content: var(--content-width);
   --spacing-gutter: var(--page-gutter);
+
+  /* Section divider */
+  --color-divider-red: var(--divider-red);
+  --color-divider-yellow: var(--divider-yellow);
+  --color-divider-green: var(--divider-green);
 }
 
 :root[data-theme="dark"] {
