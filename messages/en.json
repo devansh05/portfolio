@@ -52,5 +52,27 @@
                 "description": "Automated code reviews for GitHub pull requests"
             }
         }
+    },
+    "Experience": {
+        "title": "Experience",
+        "viewAll": "View full experience",
+        "present": "Present",
+        "items": {
+            "wex": {
+                "company": "WEX",
+                "designation": "Staff Engineer",
+                "description": "Leading the modernisation of enterprise reporting systems and building AI agents that help employers uncover insights from complex financial data."
+            },
+            "walmart": {
+                "company": "Walmart",
+                "designation": "Senior Software Engineer",
+                "description": "Designed scalable time-off management systems and built AI agents that helped associates request leave and managers plan shift coverage."
+            },
+            "nielsen": {
+                "company": "Nielsen",
+                "designation": "Senior Software Engineer",
+                "description": ""
+            }
+        }
     }
 }
