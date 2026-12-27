@@ -30,5 +30,27 @@
         "writing": "I share my experiments, experiences and learnings through my <projects>projects</projects> and <writing>writing</writing>.",
         "personal": "When I'm away from my keyboard, I enjoy travelling with my family, reading and discovering new things.",
         "connect": "Always open to interesting conversations about AI, technology and new opportunities. <contact>Say hello</contact> or connect with me on <linkedin>LinkedIn</linkedin> and <github>GitHub</github>."
+    },
+    "Projects": {
+        "title": "Projects",
+        "viewAll": "View all projects",
+        "items": {
+            "notebookLlm": {
+                "name": "AI Research Notebook",
+                "description": "AI-powered research across documents, websites and videos"
+            },
+            "chatGpt": {
+                "name": "Conversational AI",
+                "description": "An AI chat application with conversation history"
+            },
+            "autoWiki": {
+                "name": "AutoWiki",
+                "description": "Ask questions about GitHub repositories using RAG"
+            },
+            "githubPrReviewBot": {
+                "name": "AI Code Reviewer",
+                "description": "Automated code reviews for GitHub pull requests"
+            }
+        }
     }
 }
