@@ -5,12 +5,15 @@ import InlineLink from "@/components/atoms/inline-link/inline-link";
 import ProjectItem from "@/components/molecules/project-item/project-item";
 
 import { ROUTES } from "@/constants/routes";
+import { PROJECT_ICONS } from "@/constants/project-icons";
 import { PROJECTS } from "@/data/projects";
 import type { Project } from "@/types/project";
 
-const featuredProjects: readonly Project[] = PROJECTS.filter(
-  (project) => project.featured,
-);
+const featuredProjects = PROJECTS.filter((project) => project.featured);
+
+function getProjectUrl(project: Project) {
+  return project.liveUrl ?? project.githubUrl;
+}
 
 export default function FeaturedProjects() {
   const t = useTranslations("Projects");
@@ -23,7 +26,7 @@ export default function FeaturedProjects() {
 
       <ul className="flex flex-col gap-2">
         {featuredProjects.map((project) => {
-          const href = project.liveUrl ?? project.githubUrl;
+          const href = getProjectUrl(project);
 
           if (!href) return null;
 
@@ -33,6 +36,7 @@ export default function FeaturedProjects() {
                 name={t(`items.${project.id}.name`)}
                 description={t(`items.${project.id}.description`)}
                 href={href}
+                icon={PROJECT_ICONS[project.id]}
               />
             </li>
           );
