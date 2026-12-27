@@ -13,6 +13,7 @@ export default function ProjectItem({
   name,
   description,
   href,
+  icon,
 }: ProjectItemProps) {
   return (
     <a
@@ -25,6 +26,7 @@ export default function ProjectItem({
         focus-visible:outline-2 focus-visible:outline-offset-4
       "
     >
+      <Icon icon={icon} size="1.25rem" className="mt-0.5 text-foreground" />
       <span>
         <span className="font-semibold text-foreground">{name}</span>
 
