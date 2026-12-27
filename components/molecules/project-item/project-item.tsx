@@ -1,0 +1,56 @@
+import { ArrowUpRight } from "lucide-react";
+
+import Icon from "@/components/atoms/icon/icon";
+
+type ProjectItemProps = Readonly<{
+  name: string;
+  description: string;
+  href: string;
+}>;
+
+export default function ProjectItem({
+  name,
+  description,
+  href,
+}: ProjectItemProps) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="
+        group grid grid-cols-[1fr_auto] items-start gap-4
+        py-1 text-sm leading-6
+        focus-visible:outline-2 focus-visible:outline-offset-4
+      "
+    >
+      <span>
+        <span className="font-semibold text-foreground">{name}</span>
+
+        <span aria-hidden="true" className="mx-2 text-muted-foreground">
+          /
+        </span>
+
+        <span
+          className="
+            text-muted-foreground
+            transition-colors duration-200
+            group-hover:text-foreground
+          "
+        >
+          {description}
+        </span>
+      </span>
+
+      <Icon
+        icon={ArrowUpRight}
+        className="
+          mt-1 text-muted-foreground
+          transition-transform duration-200
+          motion-safe:group-hover:translate-x-0.5
+          motion-safe:group-hover:-translate-y-0.5
+        "
+      />
+    </a>
+  );
+}
