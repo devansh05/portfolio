@@ -4,9 +4,11 @@ import "./globals.css";
 import { schibstedGrotesk, sono, instrumentSerif } from "./fonts";
 
 import Container from "@/components/layout/container/container";
-import ProfileIdentity from "@/components/molecules/profile-identity/profile-identity";
+// import ProfileIdentity from "@/components/molecules/profile-identity/profile-identity";
 
-import Navigation from "@/components/molecules/navigation/navigation";
+// import Navigation from "@/components/molecules/navigation/navigation";
+
+import Header from "@/components/organisms/header/header";
 import ThemeProvider from "@/components/providers/theme-provider/theme-provider";
 
 import { getTranslations } from "next-intl/server";
@@ -42,10 +44,11 @@ export default function RootLayout({
       <body>
         <ThemeProvider>
           <Container>
-            <header className="pt-[clamp(2rem,8vw,5rem)]">
-              <ProfileIdentity />
+            {/* <header className="pt-[clamp(2rem,8vw,5rem)]">
+            <ProfileIdentity />
               <Navigation />
-            </header>
+             </header> */}
+            <Header />
             {children}
           </Container>
         </ThemeProvider>

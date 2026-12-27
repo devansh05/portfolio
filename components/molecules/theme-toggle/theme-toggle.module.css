@@ -1,0 +1,18 @@
+.goDark,
+.goLight {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.goLight {
+  display: none;
+}
+
+:global(html[data-theme="dark"]) .goDark {
+  display: none;
+}
+
+:global(html[data-theme="dark"]) .goLight {
+  display: inline-flex;
+}
