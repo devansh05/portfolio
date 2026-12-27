@@ -91,6 +91,23 @@
         "title": "Beyond Work",
         "firstParagraph": "When I’m away from my laptop, I enjoy travelling and exploring new places with my family. You’ll often find me reading in the shade of a sprawling tree in Cubbon Park, a waterfront, or in a cosy café with a good cup of filter coffee.",
         "secondParagraph": "I take a keen interest in personal finance, financial markets and investing, and like to stay informed about current affairs. I also enjoy working out and am reasonably mindful of what I eat.",
-        "thirdParagraph":"I’m naturally curious and enjoy learning new things, whether it’s an emerging technology or something entirely outside my profession."
+        "thirdParagraph": "I’m naturally curious and enjoy learning new things, whether it’s an emerging technology or something entirely outside my profession."
+    },
+    "SocialLinks": {
+        "title": "Connect with me",
+        "youtube": "YouTube",
+        "instagram": "Instagram",
+        "x": "X ( Twitter )",
+        "linkedin": "LinkedIn",
+        "github": "GitHub",
+        "resume": "Resume",
+        "email": "Email",
+        "phone": "Phone",
+        "accessibility": {
+            "resume": "View and download my resume",
+            "email": "Send me an email",
+            "phone": "Call me",
+            "x": "X (Twitter)"
+        }
     }
 }
