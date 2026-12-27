@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-
 type ContainerProps = Readonly<{
   children: ReactNode;
 }>;
