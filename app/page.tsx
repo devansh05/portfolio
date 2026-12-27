@@ -1,20 +1,13 @@
 import { useTranslations } from "next-intl";
+import Introduction from "@/components/organisms/introduction/introduction";
 
 export default function Home() {
   const profile = useTranslations("Profile");
   const navigation = useTranslations("Navigation");
 
   return (
-    <main className="p-10">
-      <h1 className="font-sans text-xl font-medium">
-        {profile("name")}{" "}
-        <span className="font-serif text-2xl italic">{profile("alias")}</span>{" "}
-        {profile("username")}
-      </h1>
-
-      <p className="font-sans">{profile("designation")}</p>
-
-      <p className="font-mono uppercase">{navigation("writing")}</p>
+    <main className="pt-[clamp(2rem,5vw,2.5rem)]">
+      <Introduction />
     </main>
   );
 }
