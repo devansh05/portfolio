@@ -1,0 +1,73 @@
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+
+  display: none;
+  place-items: center;
+
+  background-color: var(--background);
+  pointer-events: none;
+}
+
+:global(html[data-page-loader="visible"]) .loader {
+  display: grid;
+  animation: fadeOut 300ms ease 800ms forwards;
+}
+
+.dots {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 0.5rem;
+}
+
+.dot {
+  inline-size: 0.625rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+
+  animation: bounce 800ms ease-in-out 1;
+}
+
+.dot:nth-child(1) {
+  background-color: var(--divider-red);
+}
+
+.dot:nth-child(2) {
+  background-color: var(--divider-yellow);
+  animation-delay: 120ms;
+}
+
+.dot:nth-child(3) {
+  background-color: var(--divider-green);
+  animation-delay: 240ms;
+}
+
+@keyframes bounce {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+  }
+
+  30% {
+    transform: translateY(-0.625rem);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :global(html[data-page-loader="visible"]) .loader {
+    display: none;
+  }
+}

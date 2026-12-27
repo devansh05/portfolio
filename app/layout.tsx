@@ -7,6 +7,7 @@ import { schibstedGrotesk, sono, instrumentSerif } from "./fonts";
 
 import Container from "@/components/layout/container/container";
 import Header from "@/components/organisms/header/header";
+import PageLoader from "@/components/organisms/page-loader/page-loader";
 import SocialSidebar from "@/components/organisms/social-sidebar/social-sidebar";
 import ThemeProvider from "@/components/providers/theme-provider/theme-provider";
 
@@ -41,6 +42,7 @@ export default function RootLayout({
     >
       <body>
         <ThemeProvider>
+          <PageLoader />
           <Container>
             <Header />
             {children}
