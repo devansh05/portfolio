@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, type LucideIcon } from "lucide-react";
 
 import Icon from "@/components/atoms/icon/icon";
 
@@ -6,6 +6,7 @@ type ProjectItemProps = Readonly<{
   name: string;
   description: string;
   href: string;
+  icon: LucideIcon;
 }>;
 
 export default function ProjectItem({
@@ -19,7 +20,7 @@ export default function ProjectItem({
       target="_blank"
       rel="noopener noreferrer"
       className="
-        group grid grid-cols-[1fr_auto] items-start gap-4
+        group grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4
         py-1 text-sm leading-6
         focus-visible:outline-2 focus-visible:outline-offset-4
       "
