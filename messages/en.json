@@ -74,5 +74,17 @@
                 "description": ""
             }
         }
+    },
+    "Blogs": {
+        "title": "Blogs",
+        "viewAll": "View all blogs",
+        "items": {
+            "behaviouralDetectionSequenceModel": {
+                "title": "BDSM - Behavioural Detection Sequence Model"
+            },
+            "aiWritesCodeEngineersBuildThings": {
+                "title": "AI Writes Code. Engineers Build Things."
+            }
+        }
     }
 }

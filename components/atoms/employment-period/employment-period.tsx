@@ -1,7 +1,7 @@
 import { useFormatter, useTranslations } from "next-intl";
 
 import type { Experience } from "@/types/experience";
-import { formatDate } from "@/utils/format-date";
+import { formatEmploymentDate } from "@/utils/format-date";
 
 type EmploymentPeriodProps = Pick<Experience, "startDate" | "endDate">;
 
@@ -14,12 +14,12 @@ export default function EmploymentPeriod({
 
   return (
     <span>
-      <time dateTime={startDate}>{formatDate(startDate, format)}</time>
+      <time dateTime={startDate}>{formatEmploymentDate(startDate, format)}</time>
       {" – "}
       {endDate === null ? (
         t("present")
       ) : (
-        <time dateTime={endDate}>{formatDate(endDate, format)}</time>
+        <time dateTime={endDate}>{formatEmploymentDate(endDate, format)}</time>
       )}
     </span>
   );

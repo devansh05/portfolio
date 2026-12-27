@@ -2,6 +2,7 @@ import Introduction from "@/components/organisms/introduction/introduction";
 import FeaturedProjects from "@/components/organisms/featured-projects/featured-projects";
 import SectionDivider from "@/components/atoms/section-divider/section-divider";
 import FeaturedExperience from "@/components/organisms/featured-experience/featured-experience";
+import FeaturedBlogs from "@/components/organisms/featured-blogs/featured-blogs";
 
 export default function Home() {
   return (
@@ -11,6 +12,9 @@ export default function Home() {
       <FeaturedProjects />
       <SectionDivider />
       <FeaturedExperience />
+      <SectionDivider />
+      <FeaturedBlogs />
+      <SectionDivider />
     </main>
   );
 }
