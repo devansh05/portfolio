@@ -1,20 +1,16 @@
-import { useTranslations } from "next-intl";
+import Introduction from "@/components/organisms/introduction/introduction";
+import FeaturedProjects from "@/components/organisms/featured-projects/featured-projects";
+import SectionDivider from "@/components/atoms/section-divider/section-divider";
+import FeaturedExperience from "@/components/organisms/featured-experience/featured-experience";
 
 export default function Home() {
-  const profile = useTranslations("Profile");
-  const navigation = useTranslations("Navigation");
-
   return (
-    <main className="p-10">
-      <h1 className="font-sans text-xl font-medium">
-        {profile("name")}{" "}
-        <span className="font-serif text-2xl italic">{profile("alias")}</span>{" "}
-        {profile("username")}
-      </h1>
-
-      <p className="font-sans">{profile("designation")}</p>
-
-      <p className="font-mono uppercase">{navigation("writing")}</p>
+    <main className="flex flex-col gap-[clamp(1rem,2vw,1.25rem)] pt-[clamp(2rem,5vw,2.5rem)]">
+      <Introduction />
+      <SectionDivider />
+      <FeaturedProjects />
+      <SectionDivider />
+      <FeaturedExperience />
     </main>
   );
 }

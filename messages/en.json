@@ -16,11 +16,63 @@
     },
     "Metadata": {
         "title": "{name} | {designation}",
-        "description": "Professional portfolio of {name}, an {designation} with 9 years of experience."
+        "description": "Professional portfolio of {name}, an {designation} with 10 years of software engineering experience."
     },
     "Theme": {
         "goDark": "Go Dark",
         "goLight": "Go Light",
         "useSystem": "Use system theme"
+    },
+    "Introduction": {
+        "identity": "I'm an <strong>AI Full Stack Engineer</strong> building and architecting intelligent applications with RAG pipelines, AI agents and automation systems that solve real-world problems.",
+        "experience": "Over the past 10 years, I've built and delivered enterprise applications across retail and financial services, contributing to products at Walmart, Sam's Club and WEX.",
+        "engineering": "My engineering interests span full-stack development, distributed systems, software architecture and cloud computing. I enjoy exploring how emerging technologies can make software simpler, smarter and more efficient.",
+        "writing": "I share my experiments, experiences and learnings through my <projects>projects</projects> and <writing>writing</writing>.",
+        "personal": "When I'm away from my keyboard, I enjoy travelling with my family, reading and discovering new things.",
+        "connect": "Always open to interesting conversations about AI, technology and new opportunities. <contact>Say hello</contact> or connect with me on <linkedin>LinkedIn</linkedin> and <github>GitHub</github>."
+    },
+    "Projects": {
+        "title": "Projects",
+        "viewAll": "View all projects",
+        "items": {
+            "notebookLlm": {
+                "name": "AI Research Notebook",
+                "description": "AI-powered research across documents, websites and videos"
+            },
+            "chatGpt": {
+                "name": "Conversational AI",
+                "description": "An AI chat application with conversation history"
+            },
+            "autoWiki": {
+                "name": "AutoWiki",
+                "description": "Ask questions about GitHub repositories using RAG"
+            },
+            "githubPrReviewBot": {
+                "name": "AI Code Reviewer",
+                "description": "Automated code reviews for GitHub pull requests"
+            }
+        }
+    },
+    "Experience": {
+        "title": "Experience",
+        "viewAll": "View full experience",
+        "present": "Present",
+        "items": {
+            "wex": {
+                "company": "WEX",
+                "designation": "Staff Engineer",
+                "description": "Leading the modernisation of enterprise reporting systems and building AI agents that help employers uncover insights from complex financial data."
+            },
+            "walmart": {
+                "company": "Walmart",
+                "designation": "Senior Software Engineer",
+                "description": "Designed scalable time-off management systems and built AI agents that helped associates request leave and managers plan shift coverage."
+            },
+            "nielsen": {
+                "company": "Nielsen",
+                "designation": "Senior Software Engineer",
+                "description": ""
+            }
+        }
     }
 }
