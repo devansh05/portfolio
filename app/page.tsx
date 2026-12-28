@@ -3,6 +3,7 @@ import FeaturedProjects from "@/components/organisms/featured-projects/featured-
 import SectionDivider from "@/components/atoms/section-divider/section-divider";
 import FeaturedExperience from "@/components/organisms/featured-experience/featured-experience";
 import FeaturedBlogs from "@/components/organisms/featured-blogs/featured-blogs";
+import BeyondWork from "@/components/organisms/beyond-work/beyond-work";
 
 export default function Home() {
   return (
@@ -14,6 +15,8 @@ export default function Home() {
       <FeaturedExperience />
       <SectionDivider />
       <FeaturedBlogs />
+      <SectionDivider />
+      <BeyondWork />
       <SectionDivider />
     </main>
   );

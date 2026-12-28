@@ -1,17 +1,16 @@
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
+
 import "./globals.css";
 
 import { schibstedGrotesk, sono, instrumentSerif } from "./fonts";
 
 import Container from "@/components/layout/container/container";
-// import ProfileIdentity from "@/components/molecules/profile-identity/profile-identity";
-
-// import Navigation from "@/components/molecules/navigation/navigation";
-
 import Header from "@/components/organisms/header/header";
+import PageLoader from "@/components/organisms/page-loader/page-loader";
+import SocialSidebar from "@/components/organisms/social-sidebar/social-sidebar";
 import ThemeProvider from "@/components/providers/theme-provider/theme-provider";
 
-import { getTranslations } from "next-intl/server";
 import { defaultLocale, directions } from "@/i18n/config";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -43,13 +42,11 @@ export default function RootLayout({
     >
       <body>
         <ThemeProvider>
+          <PageLoader />
           <Container>
-            {/* <header className="pt-[clamp(2rem,8vw,5rem)]">
-            <ProfileIdentity />
-              <Navigation />
-             </header> */}
             <Header />
             {children}
+            <SocialSidebar />
           </Container>
         </ThemeProvider>
       </body>

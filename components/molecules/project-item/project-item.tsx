@@ -6,7 +6,7 @@ type ProjectItemProps = Readonly<{
   name: string;
   description: string;
   href: string;
-  icon: LucideIcon;
+  icon?: LucideIcon;
 }>;
 
 export default function ProjectItem({
@@ -20,13 +20,21 @@ export default function ProjectItem({
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="
-        group grid grid-cols-[auto_minmax(0,1fr)_auto] items-start gap-4
+      className={`
+        group grid items-start gap-4
         py-1 text-sm leading-6
         focus-visible:outline-2 focus-visible:outline-offset-4
-      "
+        ${
+          icon
+            ? "grid-cols-[auto_minmax(0,1fr)_auto]"
+            : "grid-cols-[minmax(0,1fr)_auto]"
+        }
+      `}
     >
-      <Icon icon={icon} size="1.25rem" className="mt-0.5 text-foreground" />
+      {icon && (
+        <Icon icon={icon} size="1.25rem" className="mt-0.5 text-foreground" />
+      )}
+
       <span>
         <span className="font-semibold text-foreground">{name}</span>
 

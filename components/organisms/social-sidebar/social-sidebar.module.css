@@ -1,0 +1,31 @@
+.socialSidebar {
+  --social-button-size: 2.75rem;
+  --social-columns: repeat(auto-fit, var(--social-button-size));
+  --social-label-width: 0fr;
+
+  inline-size: 100%;
+  max-inline-size: var(--content-width);
+
+  margin-inline: auto;
+  padding-block: 2rem;
+}
+
+@media (min-width: 48rem) and (min-height: 32rem) {
+  .socialSidebar {
+    --social-columns: max-content;
+
+    position: fixed;
+    inset-inline-end: var(--page-gutter);
+    inset-block-end: var(--page-gutter);
+
+    inline-size: max-content;
+    padding-block: 0;
+    z-index: 10;
+  }
+}
+
+@media (min-width: 58rem) and (min-height: 32rem) {
+  .socialSidebar {
+    --social-label-width: 1fr;
+  }
+}

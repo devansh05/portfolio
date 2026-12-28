@@ -34,22 +34,54 @@
     "Projects": {
         "title": "Projects",
         "viewAll": "View all projects",
+        "featured": "Featured Projects",
+        "more": "More Projects",
+        "viewSource": "View source code",
         "items": {
             "notebookLlm": {
                 "name": "AI Research Notebook",
-                "description": "AI-powered research across documents, websites and videos"
-            },
-            "chatGpt": {
-                "name": "Conversational AI",
-                "description": "An AI chat application with conversation history"
-            },
-            "autoWiki": {
-                "name": "AutoWiki",
-                "description": "Ask questions about GitHub repositories using RAG"
+                "description": "AI-powered research across documents, websites and videos",
+                "detailedDescription": "An AI-powered research workspace that enables users to explore PDFs, websites and YouTube transcripts through natural language. Built with a RAG pipeline, vector embeddings, background processing and AI memory management to deliver context-aware responses grounded in user-provided content."
             },
             "githubPrReviewBot": {
                 "name": "AI Code Reviewer",
-                "description": "Automated code reviews for GitHub pull requests"
+                "description": "Automated code reviews for GitHub pull requests",
+                "detailedDescription": "An event-driven AI agent that analyses GitHub pull requests, identifies critical changes and recommends improvements. The review workflow uses independently retryable background tasks to retrieve code changes, generate structured feedback and publish review comments directly on GitHub."
+            },
+            "chatGpt": {
+                "name": "Conversational AI",
+                "description": "An AI chat application with conversation history",
+                "detailedDescription": "A full-stack conversational AI application featuring real-time response streaming, persistent conversation history and context-aware interactions. Integrates LLMs with user authentication, database persistence and conversation management to support personalised chat experiences."
+            },
+            "autoWiki": {
+                "name": "AutoWiki",
+                "description": "Ask questions about GitHub repositories using RAG",
+                "detailedDescription": "An AI-powered codebase exploration tool that helps developers understand unfamiliar GitHub repositories through natural language. Uses Retrieval-Augmented Generation to retrieve relevant repository content and generate answers grounded in the source code."
+            },
+            "aiPitchDeck": {
+                "name": "AI Pitch Deck Generator",
+                "description": "Transform business ideas into AI-generated presentations",
+                "detailedDescription": "A full-stack AI application that transforms business ideas into structured presentations with generated content and custom illustrations. Uses AI agents, structured output validation, content guardrails and background workflows to coordinate slide generation, image processing and persistent storage."
+            },
+            "aiTerminalAssistant": {
+                "name": "AI Terminal Assistant",
+                "description": "An agentic coding assistant for the terminal",
+                "detailedDescription": "A terminal-based AI coding assistant built with the Claude Agent SDK. Supports codebase exploration, implementation planning, file modification and command execution through configurable permission modes, interactive streaming and contextual conversations."
+            },
+            "genAiWithJs": {
+                "name": "Generative AI with JavaScript",
+                "description": "Hands-on implementations of modern generative AI concepts",
+                "detailedDescription": "A collection of practical AI engineering implementations exploring LLM integration, prompt engineering, tokenisation, vector embeddings, RAG pipelines, AI agents and Model Context Protocol. Demonstrates how language models interact with external tools, knowledge sources and application services."
+            },
+            "voiceAiAgent": {
+                "name": "Voice AI Agent",
+                "description": "Voice-based AI interactions using OpenAI models",
+                "detailedDescription": "A voice-enabled AI prototype that uses a chained architecture to process spoken input, generate conversational responses and convert them back into speech. Explores the integration of speech recognition, language models and speech synthesis."
+            },
+            "projectCamp": {
+                "name": "Project Camp",
+                "description": "Backend services for a team collaboration platform",
+                "detailedDescription": "A REST API backend for a project management and team collaboration platform. Implements user authentication, account management, request validation and persistent data storage using Node.js, Express and MongoDB."
             }
         }
     },
@@ -85,6 +117,29 @@
             "aiWritesCodeEngineersBuildThings": {
                 "title": "AI Writes Code. Engineers Build Things."
             }
+        }
+    },
+    "BeyondWork": {
+        "title": "Beyond Work",
+        "firstParagraph": "When I’m away from my laptop, I enjoy travelling and exploring new places with my family. You’ll often find me reading in the shade of a sprawling tree in Cubbon Park, a waterfront, or in a cosy café with a good cup of filter coffee.",
+        "secondParagraph": "I take a keen interest in personal finance, financial markets and investing, and like to stay informed about current affairs. I also enjoy working out and am reasonably mindful of what I eat.",
+        "thirdParagraph": "I’m naturally curious and enjoy learning new things, whether it’s an emerging technology or something entirely outside my profession."
+    },
+    "SocialLinks": {
+        "title": "Connect with me",
+        "youtube": "YouTube",
+        "instagram": "Instagram",
+        "x": "X ( Twitter )",
+        "linkedin": "LinkedIn",
+        "github": "GitHub",
+        "resume": "Resume",
+        "email": "Email",
+        "phone": "Phone",
+        "accessibility": {
+            "resume": "View and download my resume",
+            "email": "Send me an email",
+            "phone": "Call me",
+            "x": "X (Twitter)"
         }
     }
 }
