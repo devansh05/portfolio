@@ -6,9 +6,9 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-import type { PROJECTS } from "@/data/projects";
+import type { FeaturedProject } from "@/data/projects";
 
-type ProjectId = (typeof PROJECTS)[number]["id"];
+type ProjectId = FeaturedProject["id"];
 
 export const PROJECT_ICONS = {
   notebookLlm: NotebookText,

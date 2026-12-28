@@ -3,4 +3,5 @@ export type Project = {
   liveUrl?: string;
   githubUrl?: string;
   featured: boolean;
+  technologies: readonly string[];
 };
