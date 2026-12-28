@@ -2,7 +2,7 @@ import { useTranslations } from "next-intl";
 
 import Heading from "@/components/atoms/heading/heading";
 import InlineLink from "@/components/atoms/inline-link/inline-link";
-import BlogItem from "@/components/molecules/blog-item/blog-item";
+import BlogList from "@/components/organisms/blog-list/blog-list";
 
 import { ROUTES } from "@/constants/routes";
 import { BLOGS } from "@/data/blogs";
@@ -18,22 +18,10 @@ export default function FeaturedBlogs() {
         {t("title")}
       </Heading>
 
-      <ul className="flex flex-col gap-2">
-        {featuredBlogs.map((blog) => (
-          <li key={blog.id}>
-            <BlogItem
-              title={t(`items.${blog.id}.title`)}
-              href={blog.url}
-              publishedAt={blog.publishedAt}
-            />
-          </li>
-        ))}
-      </ul>
+      <BlogList blogs={featuredBlogs} />
 
       <div>
-        <InlineLink href={ROUTES.BLOGS}>
-          {t("viewAll")} →
-        </InlineLink>
+        <InlineLink href={ROUTES.BLOGS}>{t("viewAll")} →</InlineLink>
       </div>
     </section>
   );

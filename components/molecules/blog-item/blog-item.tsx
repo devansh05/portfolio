@@ -4,12 +4,14 @@ import { formatBlogDate } from "@/utils/format-date";
 
 type BlogItemProps = Readonly<{
   title: string;
+  description?: string;
   href: string;
   publishedAt: string;
 }>;
 
 export default function BlogItem({
   title,
+  description,
   href,
   publishedAt,
 }: BlogItemProps) {
@@ -27,13 +29,19 @@ export default function BlogItem({
         focus-visible:outline-2 focus-visible:outline-offset-4
       "
     >
-      <span
-        className="
-          font-semibold text-foreground
-          underline-offset-4 group-hover:underline
-        "
-      >
-        {title}
+      <span className="flex flex-col gap-1">
+        <span
+          className="
+            font-semibold text-foreground
+            underline-offset-4 group-hover:underline
+          "
+        >
+          {title}
+        </span>
+
+        {description && (
+          <span className="text-muted-foreground">{description}</span>
+        )}
       </span>
 
       <time
