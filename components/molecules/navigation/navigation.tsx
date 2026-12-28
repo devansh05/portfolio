@@ -7,6 +7,7 @@ const navigationItems = [
   { label: "home", href: ROUTES.HOME },
   { label: "projects", href: ROUTES.PROJECTS },
   { label: "experience", href: ROUTES.EXPERIENCE },
+  { label: "skills", href: ROUTES.SKILLS },
   { label: "blogs", href: ROUTES.BLOGS },
 ] as const;
 

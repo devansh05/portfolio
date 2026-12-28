@@ -2,10 +2,13 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
 import Heading from "@/components/atoms/heading/heading";
+import InlineLink from "@/components/atoms/inline-link/inline-link";
 import SectionDivider from "@/components/atoms/section-divider/section-divider";
 import Text from "@/components/atoms/text/text";
 import ExperienceDetailList from "@/components/organisms/experience-detail-list/experience-detail-list";
 
+import { EXTERNAL_LINKS } from "@/constants/external-links";
+import { ROUTES } from "@/constants/routes";
 import { EXPERIENCES } from "@/data/experiences";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -71,6 +74,21 @@ export default async function ExperiencePage() {
           </section>
         </>
       )}
+
+      <SectionDivider />
+
+      <div
+        className="
+          flex flex-wrap items-center justify-between
+          gap-4 text-sm leading-6
+        "
+      >
+        <InlineLink href={ROUTES.SKILLS}>{t("viewSkills")} →</InlineLink>
+
+        <InlineLink href={EXTERNAL_LINKS.resume} external>
+          {t("viewResume")} ↗
+        </InlineLink>
+      </div>
     </main>
   );
 }

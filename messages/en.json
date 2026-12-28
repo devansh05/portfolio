@@ -11,6 +11,7 @@
         "home": "Home",
         "projects": "Projects",
         "experience": "Experience",
+        "skills": "Skills",
         "blogs": "Blogs",
         "writing": "Writing"
     },
@@ -93,6 +94,8 @@
         "disclaimer": "Employer, client and project names have been intentionally omitted from this page to maintain professional discretion and focus on my engineering contributions, responsibilities and impact.",
         "viewAll": "View full experience",
         "present": "Present",
+        "viewSkills": "View technical skills",
+        "viewResume": "View résumé",
         "sections": {
             "architecture": "Architecture & Ownership",
             "aiEngineering": "AI Engineering",
@@ -297,6 +300,53 @@
             "email": "Send me an email",
             "phone": "Call me",
             "x": "X (Twitter)"
+        }
+    },
+    "Skills": {
+        "title": "Skills",
+        "intro": "I design and build AI-powered applications and distributed systems, working across architecture, frontend, backend and cloud infrastructure.",
+        "description": "My current focus is on agentic AI, intelligent automation and modernizing enterprise applications.",
+        "categories": {
+            "aiAgenticEngineering": {
+                "title": "AI & Agentic Engineering",
+                "description": "I've built personalized AI agents with memory, tool calling and retrieval workflows that generate insights from millions of enterprise data records."
+            },
+            "systemDesignArchitecture": {
+                "title": "System Design & Architecture",
+                "description": "I design distributed systems and lead the modernization of legacy applications into scalable, independently deployable services and frontends."
+            },
+            "aiAssistedEngineering": {
+                "title": "AI-Assisted Software Engineering",
+                "description": "I use AI throughout the software development lifecycle for legacy code analysis, architecture exploration, implementation, refactoring, testing and documentation."
+            },
+            "backendEngineering": {
+                "title": "Backend & API Engineering",
+                "description": "I build backend services and APIs that support web, mobile and AI-powered applications."
+            },
+            "frontendEngineering": {
+                "title": "Frontend & Mobile Engineering",
+                "description": "I build responsive web and mobile applications with a focus on performance, maintainability and reusable component architecture."
+            },
+            "databasesDataEngineering": {
+                "title": "Databases & Data Engineering",
+                "description": "I design data models, optimize queries and build data retrieval systems for large-scale transactional and analytical workloads."
+            },
+            "cloudDevOps": {
+                "title": "Cloud & DevOps",
+                "description": "I build containerized development environments and automated deployment pipelines for independently deployable applications and services."
+            },
+            "securityAccessControl": {
+                "title": "Security & Access Control",
+                "description": "I design authentication and authorization systems that protect sensitive information and enforce fine-grained access across applications."
+            },
+            "testingQuality": {
+                "title": "Testing & Engineering Quality",
+                "description": "I improve software reliability through automated testing, code reviews and quality checks integrated into development pipelines."
+            },
+            "technicalLeadership": {
+                "title": "Technical Leadership",
+                "description": "I translate business requirements into technical architecture, mentor engineers and guide engineering decisions across distributed teams."
+            }
         }
     }
 }
