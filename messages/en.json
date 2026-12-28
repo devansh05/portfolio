@@ -109,6 +109,7 @@
     },
     "Blogs": {
         "title": "Blogs",
+        "intro": "I write about software engineering, AI, system design and lessons learned while building real-world applications.",
         "viewAll": "View all blogs",
         "items": {
             "behaviouralDetectionSequenceModel": {
