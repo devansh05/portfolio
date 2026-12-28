@@ -7,7 +7,7 @@ export default function ProfileIdentity() {
   const t = useTranslations("Profile");
   return (
     <div className="flex items-center gap-3">
-      <Avatar initials={t("initials")} />
+      <Avatar src="/images/profile.webp" alt="Devansh Bataan" />
 
       <div>
         <Heading as="h1">{t("name")}</Heading>

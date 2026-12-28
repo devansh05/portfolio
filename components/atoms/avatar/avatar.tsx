@@ -1,16 +1,23 @@
+import Image from "next/image";
+
 type AvatarProps = Readonly<{
-  initials: string;
+  src: string;
+  alt: string;
 }>;
 
-export default function Avatar({ initials }: AvatarProps) {
+export default function Avatar({ src, alt }: AvatarProps) {
   return (
-    <span
-      aria-hidden="true"
-      className="flex size-10 shrink-0 items-center justify-center
-                 rounded-full bg-foreground font-mono
-                 text-sm font-medium text-background"
-    >
-      {initials}
-    </span>
+    <Image
+      src={src}
+      alt={alt}
+      width={400}
+      height={400}
+      loading="eager"
+      unoptimized
+      className="relative size-10 shrink-0 rounded-full object-cover
+        transition-transform duration-300 ease-out
+        hover:z-10 hover:scale-150
+        motion-reduce:transition-none"
+    />
   );
 }
