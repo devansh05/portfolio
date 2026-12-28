@@ -14,8 +14,18 @@ export type EmploymentMonth =
 
 export type EmploymentDate = `${number}-${EmploymentMonth}`;
 
+export type ExperienceSection =
+  | "architecture"
+  | "aiEngineering"
+  | "leadership"
+  | "contributions"
+  | "impact";
+
 export type Experience = {
   id: string;
   startDate: EmploymentDate;
   endDate: EmploymentDate | null;
+  featured: boolean;
+  technologies?: readonly string[];
+  sections?: readonly ExperienceSection[];
 };

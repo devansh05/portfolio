@@ -7,10 +7,12 @@ import ExperienceItem from "@/components/molecules/experience-item/experience-it
 import { ROUTES } from "@/constants/routes";
 import { EXPERIENCES } from "@/data/experiences";
 
-const featuredExperiences = EXPERIENCES.slice(0, 3);
-
 export default function FeaturedExperience() {
   const t = useTranslations("Experience");
+
+  const featuredExperiences = EXPERIENCES.filter(
+    (experience) => experience.featured,
+  );
 
   return (
     <section className="flex flex-col gap-4">

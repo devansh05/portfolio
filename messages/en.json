@@ -87,23 +87,177 @@
     },
     "Experience": {
         "title": "Experience",
+        "featured": "Recent experience",
+        "earlier": "Earlier experience",
+        "intro": "I design and build AI-powered applications and distributed systems across fintech, retail, healthcare and enterprise technology. My work spans solution architecture, hands-on engineering, technical leadership and platform modernization.",
+        "disclaimer": "Employer, client and project names have been intentionally omitted from this page to maintain professional discretion and focus on my engineering contributions, responsibilities and impact.",
         "viewAll": "View full experience",
         "present": "Present",
+        "sections": {
+            "architecture": "Architecture & Ownership",
+            "aiEngineering": "AI Engineering",
+            "leadership": "Technical Leadership",
+            "contributions": "Key Contributions",
+            "impact": "Engineering & Business Impact"
+        },
         "items": {
-            "wex": {
-                "company": "WEX",
+            "enterpriseReporting": {
+                "company": "Global FinTech Enterprise",
                 "designation": "Staff Engineer",
-                "description": "Leading the modernisation of enterprise reporting systems and building AI agents that help employers uncover insights from complex financial data."
+                "project": "Enterprise Reporting & AI Analytics",
+                "description": "Leading enterprise platform modernization, distributed architecture and AI-powered reporting through multi-agent workflows."
             },
-            "walmart": {
-                "company": "Walmart",
+            "workforceManagement": {
+                "company": "Global Retail Enterprise",
                 "designation": "Senior Software Engineer",
-                "description": "Designed scalable time-off management systems and built AI agents that helped associates request leave and managers plan shift coverage."
+                "project": "Workforce Management Platform",
+                "description": "Architected cross-platform workforce management applications and AI-powered workflows for large-scale retail operations."
             },
-            "nielsen": {
-                "company": "Nielsen",
+            "enterpriseAnalytics": {
+                "company": "Enterprise Technology & Logistics",
                 "designation": "Senior Software Engineer",
+                "project": "Enterprise Analytics & Supply Chain Platforms",
+                "description": "Designed reusable frontend architecture, analytics dashboards and real-time warehouse management solutions."
+            },
+            "digitalHealthcare": {
+                "company": "Healthcare & Diagnostics",
+                "designation": "Software Engineer",
+                "project": "Digital Healthcare Platform",
+                "description": "Modernized healthcare applications and developed AI-powered customer support and digital diagnostic solutions."
+            },
+            "healthcareNetwork": {
+                "company": "Healthcare Technology",
+                "designation": "Software Engineer",
+                "project": "Healthcare Professional Network",
+                "description": "Developed cross-platform applications connecting healthcare professionals through communication, collaboration and medical search."
+            },
+            "fitnessPlatform": {
+                "company": "Fitness & Wellness",
+                "designation": "Software Engineer",
+                "project": "Digital Fitness Platform",
+                "description": "Contributed to cross-platform fitness applications with subscription management and payment integrations."
+            },
+            "independentConsulting": {
+                "company": "Independent Consulting",
+                "designation": "Freelance Software Engineer",
+                "project": "Independent Software Development",
                 "description": ""
+            },
+            "socialNetworking": {
+                "company": "Social Technology",
+                "designation": "Software Engineer",
+                "project": "Social Networking Application",
+                "description": "Developed and shipped a native iOS social networking application with multimedia sharing capabilities."
+            }
+        },
+        "details": {
+            "enterpriseReporting": {
+                "architecture": [
+                    "Leading the modernization of a **7 GB**, **5-year-old** legacy .NET monolith into distributed microservices and independently deployable microfrontends.",
+                    "Designed and presented solution architecture, high-level designs (HLDs), low-level designs (LLDs) and architectural documentation for frontend and backend systems aligned with business and leadership requirements.",
+                    "Designed and implemented an Nx-based monorepo and microfrontend architecture using import maps and manifests, enabling independent dynamic deployments through Docker and JFrog Artifactory.",
+                    "Designed database schemas, sharding strategies and shard resolvers while incorporating PHI and PII protection, role-based access control and non-blocking security requirements.",
+                    "Designed distributed reporting services using React, TypeScript, Node.js, Express.js, Redis, Kafka, AWS SQS, PostgreSQL, Nginx and Snowflake."
+                ],
+                "aiEngineering": [
+                    "Built personalized, memory-optimized multi-agent workflows using LangChain, Mem0, OpenAI APIs, AWS, Qdrant and Vercel AI SDK.",
+                    "Developed AI agents capable of retrieving business insights from **50+ million data rows** in Snowflake through vectorless Retrieval-Augmented Generation (RAG).",
+                    "Implemented streaming AI responses, intelligent tool orchestration, contextual memory, few-shot prompting and Hypothetical Document Embeddings (HyDE) to improve retrieval and response quality.",
+                    "Integrated Claude, Copilot and Gemini into engineering workflows for legacy code analysis, architectural documentation, service scaffolding and unit-test generation."
+                ],
+                "leadership": [
+                    "Mentored engineers on AI engineering, microservices, monorepos and microfrontend architecture through technical workshops and code reviews.",
+                    "Collaborated with engineering and business leadership to align architectural decisions with product requirements.",
+                    "Supported technical hiring and engineering alignment across teams in the United States and Brazil.",
+                    "Established AI-assisted code review practices and automated engineering quality checks covering type safety, linting, sensitive information, dead code and code quality.",
+                    "Built reusable Docker and Docker Compose environments and CI/CD pipelines using GitHub Actions and JFrog Artifactory."
+                ],
+                "impact": [
+                    "Reduced First Contentful Paint (FCP) to **under 100 ms** on targeted application flows in business benchmarks through optimized microfrontend lazy loading and delivery strategies.",
+                    "Scaled Snowflake-backed query workflows to process **1.5M rows per query** for **500+ concurrent active users**.",
+                    "Reduced initial service setup time by **~30%** through reusable architecture templates, Docker Compose and AI-assisted scaffolding.",
+                    "Achieved data retrieval latency of **under 2 seconds** across PostgreSQL and Snowflake through optimized queries, database sharding and shard resolvers.",
+                    "Resolved CI/CD blockers and delivered the platform's **first automated QA and UAT deployment**."
+                ]
+            },
+            "workforceManagement": {
+                "architecture": [
+                    "Designed and architected the migration of a time-off management platform into reusable microfrontends and independently scalable microservices.",
+                    "Designed a shared cross-platform architecture supporting **5 container applications**, saving **~1,680 development hours**.",
+                    "Architected a Backend for Frontend (BFF) layer to abstract frontend integrations and route requests across multiple microservices and distributed databases.",
+                    "Architected a monorepo-based microfrontend platform supporting **1.5M daily users** with **95% test coverage**.",
+                    "Redesigned distributed backend services using Kafka and Redis to support high-volume workforce transactions."
+                ],
+                "aiEngineering": [
+                    "Developed Retrieval-Augmented Generation (RAG) solutions using enterprise Claude AI agents, tools, guardrails and AI SDKs to deliver contextual workforce insights for store managers and payroll teams.",
+                    "Implemented AI agents with LangChain, conversational memory, OpenFGA and role-based access control, enabling employees to submit time-off requests through natural language.",
+                    "Developed AI-powered dashboards enabling managers to approve or reject requests and access workforce analytics and store performance insights.",
+                    "Architected a memory-optimized multi-agent RAG pipeline with tool orchestration to automate employee substitution and workforce coverage recommendations."
+                ],
+                "contributions": [
+                    "Designed and delivered reusable frontend and backend functionality across multiple enterprise web and mobile applications.",
+                    "Implemented cross-platform solutions using React, React Native, TypeScript, GraphQL, Express.js, PostgreSQL, Redis, Kafka and Zustand.",
+                    "Integrated fine-grained authorization and role-based access controls across workforce management workflows.",
+                    "Optimized Docker Compose and containerized frontend development environments to simplify engineering onboarding."
+                ],
+                "impact": [
+                    "Saved **~45,000 annual work hours** through cross-platform application development and workforce management improvements.",
+                    "Delivered **48% efficiency gains** in time-off management at just **50% store adoption** through a redesigned Backend for Frontend architecture.",
+                    "Reduced manager decision-making time for employee substitution from **~2 hours to 5 minutes** through multi-agent AI automation during high-traffic periods.",
+                    "Supported **~285K time-off transactions per cycle** through redesigned microservices using Kafka and Redis.",
+                    "Reduced frontend development environment setup time from **3 days to ~30 minutes** through Docker Compose and container optimization."
+                ]
+            },
+            "enterpriseAnalytics": {
+                "architecture": [
+                    "Designed and developed reusable headless UI form and table components supporting advanced filtering, sorting, inline editing, nested rows and fixed columns.",
+                    "Architected and delivered cross-platform SaaS applications for warehouse and freight handling management using React Native, React, TypeScript, Node.js, Express.js and MongoDB.",
+                    "Designed microservices supporting real-time scheduling, operational analytics and warehouse automation workflows."
+                ],
+                "contributions": [
+                    "Developed analytics and data visualization dashboards supporting warehouse operations and business decision-making.",
+                    "Implemented Okta authentication, Redux state optimization and automated frontend testing using React Testing Library.",
+                    "Integrated CI/CD pipelines and over-the-air mobile application updates.",
+                    "Collaborated with distributed engineering and product teams across the United States, Australia, New Zealand, Israel and Malaysia on product delivery and prioritization."
+                ],
+                "impact": [
+                    "Reduced implementation effort by **75–90%** through reusable headless UI components and shared frontend architecture.",
+                    "Achieved **~85% test coverage** across key frontend workflows, improving release confidence.",
+                    "Contributed to UI and AWS optimization initiatives that helped improve customer retention and business outcomes in **Q1 2023**."
+                ]
+            },
+            "digitalHealthcare": {
+                "contributions": [
+                    "Modernized healthcare web and mobile applications using React, React Native, TypeScript, Node.js, MongoDB and Firebase Analytics.",
+                    "Designed and developed a DNA testing module supporting digital diagnostic services.",
+                    "Implemented an AI-powered customer support chatbot to automate repetitive customer interactions for sales and marketing teams.",
+                    "Integrated push notifications, digital payment gateways and application analytics.",
+                    "Published mobile applications to the Apple App Store and Google Play Store and deployed web applications through CI/CD pipelines."
+                ],
+                "impact": [
+                    "Contributed to **~7% sales growth** through the design and development of a DNA testing module, receiving **direct CEO recognition**.",
+                    "Saved **~23,800 work hours annually** through AI-powered customer support automation.",
+                    "Delivered operational cost savings of approximately **INR 35 lakhs per year** for sales and marketing teams through conversational AI."
+                ]
+            },
+            "healthcareNetwork": {
+                "contributions": [
+                    "Modernized legacy MERN-stack web and mobile applications for healthcare professionals.",
+                    "Architected social networking, real-time communication and medical search functionality using sockets and Realm database.",
+                    "Integrated Razorpay payment services and local data persistence for mobile applications."
+                ]
+            },
+            "fitnessPlatform": {
+                "contributions": [
+                    "Contributed to the development of a fitness aggregation platform across web, Android and iOS.",
+                    "Implemented subscription management and Apple Pay integrations supporting digital fitness services."
+                ]
+            },
+            "socialNetworking": {
+                "contributions": [
+                    "Developed and shipped a native iOS social networking application using Swift.",
+                    "Implemented multi-photo upload functionality supporting multimedia sharing and social interactions."
+                ]
             }
         }
     },
