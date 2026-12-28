@@ -6,9 +6,13 @@ import type { Blog } from "@/types/blog";
 
 type BlogListProps = Readonly<{
   blogs: readonly Blog[];
+  showDescription?: boolean;
 }>;
 
-export default function BlogList({ blogs }: BlogListProps) {
+export default function BlogList({
+  blogs,
+  showDescription = false,
+}: BlogListProps) {
   const t = useTranslations("Blogs");
 
   return (
@@ -17,6 +21,9 @@ export default function BlogList({ blogs }: BlogListProps) {
         <li key={blog.id}>
           <BlogItem
             title={t(`items.${blog.id}.title`)}
+            description={
+              showDescription ? t(`items.${blog.id}.description`) : undefined
+            }
             href={blog.url}
             publishedAt={blog.publishedAt}
           />

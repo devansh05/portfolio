@@ -5,6 +5,7 @@ import { getTranslations } from "next-intl/server";
 import Heading from "@/components/atoms/heading/heading";
 import SectionDivider from "@/components/atoms/section-divider/section-divider";
 import BlogList from "@/components/organisms/blog-list/blog-list";
+import Text from "@/components/atoms/text/text";
 
 import { BLOGS } from "@/data/blogs";
 import { groupBlogsByYear } from "@/utils/group-blogs-by-year";
@@ -17,6 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     title: `${t("title")} | ${profile("name")}`,
+    description: t("intro"),
   };
 }
 
@@ -33,6 +35,8 @@ export default async function BlogsPage() {
         pb-[clamp(2rem,5vw,4rem)]
       "
     >
+      <Text variant="muted">{t("intro")}</Text>
+      <SectionDivider />
       {blogGroups.map(({ year, blogs }, index) => (
         <Fragment key={year}>
           {index > 0 && <SectionDivider />}
@@ -42,8 +46,9 @@ export default async function BlogsPage() {
               {year} · {blogs.length}
             </Heading>
 
-            <BlogList blogs={blogs} />
+            <BlogList blogs={blogs} showDescription />
           </section>
+          <SectionDivider />
         </Fragment>
       ))}
     </main>

@@ -109,14 +109,16 @@
     },
     "Blogs": {
         "title": "Blogs",
-        "intro": "I write about software engineering, AI, system design and lessons learned while building real-world applications.",
+        "intro": "I write about software engineering, system design, AI and the decisions behind building real-world systems. These articles capture my experiments, lessons learned and perspectives on how technology is evolving.",
         "viewAll": "View all blogs",
         "items": {
             "behaviouralDetectionSequenceModel": {
-                "title": "BDSM - Behavioural Detection Sequence Model"
+                "title": "BDSM - Behavioural Detection Sequence Model",
+                "description": "How X detects bots by analysing user behaviour and why behavioural patterns can reveal more than content alone."
             },
             "aiWritesCodeEngineersBuildThings": {
-                "title": "AI Writes Code. Engineers Build Things."
+                "title": "AI Writes Code. Engineers Build Things.",
+                "description": "How LLMs work, what AI means for software developers and why engineering skills still matter."
             }
         }
     },
