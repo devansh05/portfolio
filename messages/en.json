@@ -25,12 +25,9 @@
         "useSystem": "Use system theme"
     },
     "Introduction": {
-        "identity": "I'm an <strong>AI Full Stack Engineer</strong> building and architecting intelligent applications with RAG pipelines, AI agents and automation systems that solve real-world problems.",
-        "experience": "Over the past 10 years, I've built and delivered enterprise applications across retail and financial services, contributing to products at Walmart, Sam's Club and WEX.",
-        "engineering": "My engineering interests span full-stack development, distributed systems, software architecture and cloud computing. I enjoy exploring how emerging technologies can make software simpler, smarter and more efficient.",
-        "writing": "I share my experiments, experiences and learnings through my <projects>projects</projects> and <writing>writing</writing>.",
-        "personal": "When I'm away from my keyboard, I enjoy travelling with my family, reading and discovering new things.",
-        "connect": "Always open to interesting conversations about AI, technology and new opportunities. <contact>Say hello</contact> or connect with me on <linkedin>LinkedIn</linkedin> and <github>GitHub</github>."
+        "identity": "I build Ai-powered applications, distributed systems and developer tools. Over the past decade, I've worked on products for Walmart, Sam's Club, WEX & Nielsen.",
+        "engineering": "Currently I'm exploring AI agents, RAG and automation.",
+        "connect": "<contact>Say hello</contact> or find me on <linkedin>LinkedIn</linkedin> and <github>GitHub</github>."
     },
     "Projects": {
         "title": "Projects",
@@ -269,6 +266,10 @@
         "intro": "I write about software engineering, system design, AI and the decisions behind building real-world systems. These articles capture my experiments, lessons learned and perspectives on how technology is evolving.",
         "viewAll": "View all blogs",
         "items": {
+            "buyADomain": {
+                "title": "Buy a Domain",
+                "description": "Why buying a domain before writing your first line of code can turn an idea into a commitment."
+            },
             "behaviouralDetectionSequenceModel": {
                 "title": "BDSM - Behavioural Detection Sequence Model",
                 "description": "How X detects bots by analysing user behaviour and why behavioural patterns can reveal more than content alone."

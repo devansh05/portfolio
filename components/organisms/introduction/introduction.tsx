@@ -1,9 +1,8 @@
 import { useTranslations } from "next-intl";
-import Text from "@/components/atoms/text/text";
 
+import Text from "@/components/atoms/text/text";
 import InlineLink from "@/components/atoms/inline-link/inline-link";
 
-import { ROUTES } from "@/constants/routes";
 import { EXTERNAL_LINKS } from "@/constants/external-links";
 
 export default function Introduction() {
@@ -11,30 +10,9 @@ export default function Introduction() {
 
   return (
     <div className="flex flex-col gap-4">
-      <Text>
-        {t.rich("identity", {
-          strong: (chunks) => (
-            <strong className="font-semibold">{chunks}</strong>
-          ),
-        })}
-      </Text>
-
-      <Text>{t("experience")}</Text>
+      <Text>{t("identity")}</Text>
 
       <Text>{t("engineering")}</Text>
-
-      <Text>
-        {t.rich("writing", {
-          projects: (chunks) => (
-            <InlineLink href={ROUTES.PROJECTS}>{chunks}</InlineLink>
-          ),
-          writing: (chunks) => (
-            <InlineLink href={ROUTES.BLOGS}>{chunks}</InlineLink>
-          ),
-        })}
-      </Text>
-
-      <Text>{t("personal")}</Text>
 
       <Text>
         {t.rich("connect", {
