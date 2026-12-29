@@ -6,7 +6,7 @@ type ContainerProps = Readonly<{
 export default function Container({ children }: ContainerProps) {
   return (
     <div className="px-gutter">
-      <div className="mx-auto w-full max-w-content">{children}</div>
+      <div className="mx-auto w-full max-w-content pb-5">{children}</div>
     </div>
   );
 }

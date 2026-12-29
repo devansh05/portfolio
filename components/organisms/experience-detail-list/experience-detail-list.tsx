@@ -14,7 +14,7 @@ export default function ExperienceDetailList({
   const t = useTranslations("Experience");
 
   return (
-    <ul className="flex flex-col gap-[clamp(2.5rem,6vw,4rem)]">
+    <ul className="flex flex-col gap-3">
       {experiences.map((experience) => {
         const sections = (experience.sections ?? []).map((section) => ({
           id: section,
