@@ -129,7 +129,7 @@
                 "company": "Healthcare Technology",
                 "designation": "Software Engineer",
                 "project": "Healthcare Professional Network",
-                "description": "Developed cross-platform applications connecting healthcare professionals through communication, collaboration and medical search."
+                "description": "Developed cross-platform applications connecting healthcare professionals through communication, collaboration and medical search. Modernized legacy MERN-stack web and mobile applications. In a social networking, real-time communication and search functionality using web sockets."
             },
             "fitnessPlatform": {
                 "company": "Fitness & Wellness",
@@ -147,7 +147,7 @@
                 "company": "Social Technology",
                 "designation": "Software Engineer",
                 "project": "Social Networking Application",
-                "description": "Developed and shipped a native iOS social networking application with multimedia sharing capabilities."
+                "description": "Developed and shipped a native iOS social networking application with multimedia sharing capabilities using Swift."
             }
         },
         "details": {
@@ -230,33 +230,27 @@
                 "contributions": [
                     "Modernized healthcare web and mobile applications using React, React Native, TypeScript, Node.js, MongoDB and Firebase Analytics.",
                     "Designed and developed a DNA testing module supporting digital diagnostic services.",
-                    "Implemented an AI-powered customer support chatbot to automate repetitive customer interactions for sales and marketing teams.",
-                    "Integrated push notifications, digital payment gateways and application analytics.",
-                    "Published mobile applications to the Apple App Store and Google Play Store and deployed web applications through CI/CD pipelines."
+                    "Implemented an AI-powered customer support chatbot for sales and marketing teams.",
+                    "Published cross platform apps using automated CI/CD pipelines."
                 ],
                 "impact": [
                     "Contributed to **~7% sales growth** through the design and development of a DNA testing module, receiving **direct CEO recognition**.",
-                    "Saved **~23,800 work hours annually** through AI-powered customer support automation.",
-                    "Delivered operational cost savings of approximately **INR 35 lakhs per year** for sales and marketing teams through conversational AI."
+                    "Saved **~23,800 work hours annually** through AI-powered customer support automation."
                 ]
             },
             "healthcareNetwork": {
                 "contributions": [
-                    "Modernized legacy MERN-stack web and mobile applications for healthcare professionals.",
-                    "Architected social networking, real-time communication and medical search functionality using sockets and Realm database.",
-                    "Integrated Razorpay payment services and local data persistence for mobile applications."
+                    "Modernized legacy MERN-stack web and mobile applications. In a social networking, real-time communication and search functionality using web sockets."
                 ]
             },
             "fitnessPlatform": {
                 "contributions": [
-                    "Contributed to the development of a fitness aggregation platform across web, Android and iOS.",
-                    "Implemented subscription management and Apple Pay integrations supporting digital fitness services."
+                    "Contributed to the development of a fitness platform across web, Android and iOS, with payment gateways."
                 ]
             },
             "socialNetworking": {
                 "contributions": [
-                    "Developed and shipped a native iOS social networking application using Swift.",
-                    "Implemented multi-photo upload functionality supporting multimedia sharing and social interactions."
+                    "Developed and shipped a native iOS social networking application using Swift, with multi-photo uploads."
                 ]
             }
         }
