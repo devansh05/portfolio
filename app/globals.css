@@ -8,12 +8,12 @@
   --border: #e4dac1;
 
   /* Layout */
-  --content-width: 34rem;
+  --content-width: 50rem;
   --page-gutter: clamp(1rem, 5vw, 2rem);
 
   /* Typography */
-  --body-font-size: 0.875rem;
-  --body-line-height: calc(24 / 14);
+  --body-font-size: 0.9375rem;
+  --body-line-height: calc(25 / 15);
 
   /* Section divider */
   --divider-red: #e65a3b;
@@ -48,6 +48,14 @@
   --color-divider-red: var(--divider-red);
   --color-divider-yellow: var(--divider-yellow);
   --color-divider-green: var(--divider-green);
+
+  /* Font sizes */
+  --text-xs: 0.8125rem;
+  --text-sm: var(--body-font-size);
+  --text-sm--line-height: var(--body-line-height);
+  --text-base: 1.0625rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.3125rem;
 }
 
 :root[data-theme="dark"] {

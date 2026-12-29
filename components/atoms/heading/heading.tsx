@@ -9,8 +9,8 @@ type HeadingProps = Readonly<{
 const headingStyles = {
   title: "text-xl font-semibold tracking-tight",
   section:
-    "font-mono text-[0.8125rem] font-medium uppercase tracking-wider text-muted-foreground",
-  item: "text-sm font-semibold leading-6 text-foreground",
+    "font-mono text-[0.875rem] font-medium uppercase tracking-wider text-muted-foreground",
+  item: "text-sm font-semibold leading-[1.5625rem] text-foreground",
 } as const;
 
 export default function Heading({

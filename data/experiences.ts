@@ -91,14 +91,14 @@ export const EXPERIENCES: readonly Experience[] = [
       "WebSockets",
       "Realm",
     ],
-    sections: ["contributions"],
+    sections: [],
   },
   {
     id: "fitnessPlatform",
     startDate: "2018-11",
     endDate: "2019-07",
     featured: false,
-    sections: ["contributions"],
+    sections: [],
   },
   {
     id: "independentConsulting",
@@ -112,6 +112,6 @@ export const EXPERIENCES: readonly Experience[] = [
     endDate: "2018-05",
     featured: false,
     technologies: ["Swift", "iOS"],
-    sections: ["contributions"],
+    sections: [],
   },
 ];

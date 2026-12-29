@@ -25,12 +25,9 @@
         "useSystem": "Use system theme"
     },
     "Introduction": {
-        "identity": "I'm an <strong>AI Full Stack Engineer</strong> building and architecting intelligent applications with RAG pipelines, AI agents and automation systems that solve real-world problems.",
-        "experience": "Over the past 10 years, I've built and delivered enterprise applications across retail and financial services, contributing to products at Walmart, Sam's Club and WEX.",
-        "engineering": "My engineering interests span full-stack development, distributed systems, software architecture and cloud computing. I enjoy exploring how emerging technologies can make software simpler, smarter and more efficient.",
-        "writing": "I share my experiments, experiences and learnings through my <projects>projects</projects> and <writing>writing</writing>.",
-        "personal": "When I'm away from my keyboard, I enjoy travelling with my family, reading and discovering new things.",
-        "connect": "Always open to interesting conversations about AI, technology and new opportunities. <contact>Say hello</contact> or connect with me on <linkedin>LinkedIn</linkedin> and <github>GitHub</github>."
+        "identity": "I build Ai-powered applications, distributed systems and developer tools. Over the past decade, I've worked on products for Walmart, Sam's Club, WEX & Nielsen.",
+        "engineering": "Currently I'm exploring AI agents, RAG and automation.",
+        "connect": "<contact>Say hello</contact> or find me on <linkedin>LinkedIn</linkedin> and <github>GitHub</github>."
     },
     "Projects": {
         "title": "Projects",
@@ -132,7 +129,7 @@
                 "company": "Healthcare Technology",
                 "designation": "Software Engineer",
                 "project": "Healthcare Professional Network",
-                "description": "Developed cross-platform applications connecting healthcare professionals through communication, collaboration and medical search."
+                "description": "Developed cross-platform applications connecting healthcare professionals through communication, collaboration and medical search. Modernized legacy MERN-stack web and mobile applications. In a social networking, real-time communication and search functionality using web sockets."
             },
             "fitnessPlatform": {
                 "company": "Fitness & Wellness",
@@ -150,7 +147,7 @@
                 "company": "Social Technology",
                 "designation": "Software Engineer",
                 "project": "Social Networking Application",
-                "description": "Developed and shipped a native iOS social networking application with multimedia sharing capabilities."
+                "description": "Developed and shipped a native iOS social networking application with multimedia sharing capabilities using Swift."
             }
         },
         "details": {
@@ -233,33 +230,27 @@
                 "contributions": [
                     "Modernized healthcare web and mobile applications using React, React Native, TypeScript, Node.js, MongoDB and Firebase Analytics.",
                     "Designed and developed a DNA testing module supporting digital diagnostic services.",
-                    "Implemented an AI-powered customer support chatbot to automate repetitive customer interactions for sales and marketing teams.",
-                    "Integrated push notifications, digital payment gateways and application analytics.",
-                    "Published mobile applications to the Apple App Store and Google Play Store and deployed web applications through CI/CD pipelines."
+                    "Implemented an AI-powered customer support chatbot for sales and marketing teams.",
+                    "Published cross platform apps using automated CI/CD pipelines."
                 ],
                 "impact": [
                     "Contributed to **~7% sales growth** through the design and development of a DNA testing module, receiving **direct CEO recognition**.",
-                    "Saved **~23,800 work hours annually** through AI-powered customer support automation.",
-                    "Delivered operational cost savings of approximately **INR 35 lakhs per year** for sales and marketing teams through conversational AI."
+                    "Saved **~23,800 work hours annually** through AI-powered customer support automation."
                 ]
             },
             "healthcareNetwork": {
                 "contributions": [
-                    "Modernized legacy MERN-stack web and mobile applications for healthcare professionals.",
-                    "Architected social networking, real-time communication and medical search functionality using sockets and Realm database.",
-                    "Integrated Razorpay payment services and local data persistence for mobile applications."
+                    "Modernized legacy MERN-stack web and mobile applications. In a social networking, real-time communication and search functionality using web sockets."
                 ]
             },
             "fitnessPlatform": {
                 "contributions": [
-                    "Contributed to the development of a fitness aggregation platform across web, Android and iOS.",
-                    "Implemented subscription management and Apple Pay integrations supporting digital fitness services."
+                    "Contributed to the development of a fitness platform across web, Android and iOS, with payment gateways."
                 ]
             },
             "socialNetworking": {
                 "contributions": [
-                    "Developed and shipped a native iOS social networking application using Swift.",
-                    "Implemented multi-photo upload functionality supporting multimedia sharing and social interactions."
+                    "Developed and shipped a native iOS social networking application using Swift, with multi-photo uploads."
                 ]
             }
         }
@@ -269,6 +260,10 @@
         "intro": "I write about software engineering, system design, AI and the decisions behind building real-world systems. These articles capture my experiments, lessons learned and perspectives on how technology is evolving.",
         "viewAll": "View all blogs",
         "items": {
+            "buyADomain": {
+                "title": "Buy a Domain",
+                "description": "Why buying a domain before writing your first line of code can turn an idea into a commitment."
+            },
             "behaviouralDetectionSequenceModel": {
                 "title": "BDSM - Behavioural Detection Sequence Model",
                 "description": "How X detects bots by analysing user behaviour and why behavioural patterns can reveal more than content alone."

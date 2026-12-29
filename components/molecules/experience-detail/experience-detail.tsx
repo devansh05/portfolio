@@ -33,17 +33,22 @@ export default function ExperienceDetail({
   sections,
 }: ExperienceDetailProps) {
   return (
-    <article className="flex flex-col gap-4">
+    <article className="flex flex-col gap-3">
       <header className="flex flex-col gap-1">
         <Heading as="h3" variant="item">
           {designation}
         </Heading>
 
-        <Text>{company}</Text>
+        <div
+          className="grid grid-cols-[minmax(0,1fr)_auto]
+          items-start"
+        >
+          <Text>{company}</Text>
 
-        <Text variant="muted">
-          <EmploymentPeriod startDate={startDate} endDate={endDate} />
-        </Text>
+          <Text variant="muted">
+            <EmploymentPeriod startDate={startDate} endDate={endDate} />
+          </Text>
+        </div>
       </header>
 
       <div className="flex flex-col gap-2">
@@ -82,6 +87,8 @@ export default function ExperienceDetail({
           ))}
         </ul>
       )}
+
+      <hr className="my-1 border-gray-600" />
     </article>
   );
 }
